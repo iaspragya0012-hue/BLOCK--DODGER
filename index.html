@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Connects style.css -->
+  <link rel="stylesheet" href="style.css">
+
+ <!-- Connects script.js; defer waits until the HTML is loaded -->
+  <script src="script.js" defer></script>
+
+    <title>Block Dodger</title>
+</head>
+<body>
+     <main class="game-card">
+    <header>
+      <p class="eyebrow">A quick arcade game</p>
+      <h1>Block Dodger</h1>
+      <p class="instructions">
+        Dodge the falling blocks for 30 seconds. Move with
+        <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>.
+      </p>
+    </header>
+
+     <section class="hud" aria-label="Game status">
+      <p>Time: <strong id="time">30</strong>s</p>
+      <p>Dodged: <strong id="score">0</strong></p>
+    </section>
+
+     <div id="game" class="game-area" role="application"
+         aria-label="Block Dodger game area">
+      <div id="player" class="player" aria-label="Player"></div>
+      <div id="message" class="message" aria-live="polite">
+        Press Start Game when you're ready.
+      </div>
+    </div>
+     <p class="help-text">Tip: keep moving to avoid the blocks.</p>
+  </main>
+
+  <button id="startButton" class="start-button" type="button">
+  Start Game
+</button>
+    
+</body>
+</html>
